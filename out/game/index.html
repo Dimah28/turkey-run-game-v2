@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Dash — Thanksgiving Turkey Escape</title>
+<meta name="description" content="Gobble Dash: a Thanksgiving turkey escape runner. Outrun the farmer across 4 farm zones, dodge 5 hazards, grab 6 pickups, 3 lives, 1,500m to freedom.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <h1>🦃 Gobble Dash</h1>
+    <p class="tag">The Thanksgiving Turkey Escape — 3 lives · 5 hazards · 6 pickups · 4 zones · 1,500m to freedom</p>
+  </header>
+  <div class="stage">
+    <canvas id="game" width="960" height="540"></canvas>
+  </div>
+  <div class="pad">
+    <button id="btn-left" aria-label="Move left">◀</button>
+    <button id="btn-jump">JUMP</button>
+    <button id="btn-slide">SLIDE</button>
+    <button id="btn-right" aria-label="Move right">▶</button>
+    <button id="btn-start">▶ START</button>
+    <button id="btn-pause">⏸ PAUSE</button>
+    <button id="btn-mute">🔊 Sound</button>
+  </div>
+  <div class="diff">
+    <span>Difficulty:</span>
+    <button data-diff="easy">Easy · 4 lives</button>
+    <button data-diff="normal" class="on">Normal · 3 lives</button>
+    <button data-diff="hard">Hard · 2 lives</button>
+  </div>
+  <section class="about">
+    <h2>How to play</h2>
+    <p>You are the turkey. Thanksgiving is today, the farmer is right behind you, and the oven is ahead of you. Run 1,500 metres through the Barnyard, the Cornfield, the Pumpkin Patch and the Forest Edge — then you are free.</p>
+    <ul>
+      <li><strong>Jump</strong> (Space / ↑ / W / click / JUMP button) over fences, hay bales, ovens and rolling pumpkins.</li>
+      <li><strong>Sidestep</strong> (← → / A D) the falling carving knives — a red warning marks where each one lands.</li>
+      <li><strong>Slide</strong> (↓ / S) under nothing — sliding is for style points and low branches; it also makes you a smaller target.</li>
+      <li><strong>Sprint</strong> (Shift) to pull away, but watch the stamina bar: empty legs do not sprint.</li>
+      <li><strong>Pickups:</strong> corn +100, pumpkin pie +250, feather shield (one free hit), gravy boat (5s slow motion), golden egg +500 and the farmer falls back, cranberry (full stamina). Chain pickups without a hit to build a combo up to x5.</li>
+      <li><strong>The farmer:</strong> every hit costs a life and 12m of gap. At 0m — or 0 lives — you are dinner. Every 500m he trips and you gain 5m.</li>
+      <li><strong>Pause</strong> (P), <strong>mute</strong> (M). Best distance is saved on this machine.</li>
+    </ul>
+    <p class="fine">An original game for the make.fun turkey-run-game-01 bounty. Every sprite is drawn in code on the canvas and every sound is synthesized with WebAudio — no copied art, music or names.</p>
+  </section>
+  <div id="autotest" hidden></div>
+</main>
+<script type="module" src="game.js"></script>
+</body>
+</html>
